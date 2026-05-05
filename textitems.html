@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <div id="textitems-navigation" title="Navigation Links - All 7 Pages" style="background-color:#E0D5B5; padding:12px; border:2px solid #B89B5B;">
+        <strong>🔗 NAVIGATION MENU:</strong><br>
+        <a href="index.html">🏠 Home</a> &nbsp;|&nbsp;
+        <a href="about.html">👤 About</a> &nbsp;|&nbsp;
+        <a href="topics.html">📖 Topics</a> &nbsp;|&nbsp;
+        <a href="details.html">🔍 Details</a> &nbsp;|&nbsp;
+        <a href="formatting.html">🎨 Formatting</a> &nbsp;|&nbsp;
+        <a href="lists.html">📋 Lists</a> &nbsp;|&nbsp;
+        <a href="textitems.html">✒️ Text Items</a>
+    </div>
+    
+    <meta charset="UTF-8">
+    <title>Text Items | My Learning Website</title>
+</head>
+<body id="textitems-page-body" title="Text Items Page - Blockquote, HR, Special Chars, Comment" bgcolor="#F5F0E8">
+
+    <!-- ========== HTML COMMENT (requirement #4) ========== -->
+    <!-- This is an HTML comment. It is visible only in the source code, not in the browser window. 
+         Comments are useful for explaining code, leaving notes for yourself or other developers, 
+         and temporarily disabling code without deleting it. -->
+
+    <!-- main heading -->
+    <h1> Text Items & Special Elements</h1>
+
+    <!-- ========== HORIZONTAL LINE (requirement #2) ========== -->
+    <hr>
+
+    <!-- introduction paragraph -->
+    <p>
+        This page demonstrates important <b>text-related HTML elements</b> including:
+        <u>&lt;blockquote&gt;</u> for quotations, <u>&lt;hr&gt;</u> for horizontal rules,
+        <u>special character entities</u>, and <u>HTML comments</u> (visible in the source code).
+    </p>
+
+    <br>
+
+    <!-- ========== 1. BLOCKQUOTE (requirement #1) ========== -->
+    <h2> 1. Blockquote (&lt;blockquote&gt;)</h2>
+    
+    <p>
+        The <b>&lt;blockquote&gt;</b> tag is used to display a long quotation from another source.
+        Browsers typically indent blockquotes to distinguish them from regular paragraphs.
+    </p>
+
+    <blockquote id="famous-quote" title="Inspirational Quote about Technology" style="background-color:#E8E0D0; padding:15px; margin:15px 30px; border-left:5px solid #8B6946;">
+        <i>"Get Rich or Die Tryin."</i>
+        <br><br>
+        <b>— 50 Cent</b>
+    </blockquote>
+
+    <p>
+        Another example of a blockquote about learning and education:
+    </p>
+
+    <blockquote style="background-color:#DDE8F0; padding:12px; margin:10px 40px; border-left:4px solid #2C6E9E;">
+        <i>"Only God can judge me."</i>
+        <br><br>
+        <b>— Tupac Shakur</b>
+    </blockquote>
+
+    <br>
+
+    <!-- ========== 2. HORIZONTAL LINE (requirement #2) ========== -->
+    <h2> 2. Horizontal Line (&lt;hr&gt;)</h2>
+    
+    <p>
+        The <b>&lt;hr&gt;</b> (horizontal rule) tag creates a thematic break or separator between sections.
+        Below are multiple examples of horizontal lines with different attributes.
+    </p>
+
+    <!-- standard horizontal line -->
+    <p><b>Standard horizontal line:</b></p>
+    <hr>
+
+    <p><b>Horizontal line with width="50%":</b></p>
+    <hr width="50%">
+
+    <p><b>Horizontal line with size="5" (thickness):</b></p>
+    <hr size="5">
+
+    <p><b>Horizontal line with noshade (no shadow effect):</b></p>
+    <hr noshade>
+
+    <p><b>Horizontal line with width="70%" and size="3":</b></p>
+    <hr width="70%" size="3">
+
+    <p><b>Horizontal line with color attribute (dark brown):</b></p>
+    <hr color="#8B6946" size="2">
+
+    <br>
+
+    <!-- ========== 3. SPECIAL CHARACTERS (requirement #3) ========== -->
+    <h2> 3. Special Characters (HTML Entities)</h2>
+    
+    <p>
+        Special characters are written using <b>HTML entities</b> (codes that start with <b>&amp;</b> and end with <b>;</b>).
+        This allows you to display symbols that are not on your keyboard or that would otherwise be interpreted as HTML code.
+    </p>
+
+    <!-- table of special characters for neat organization -->
+    <table border="1" cellpadding="8" cellspacing="0" style="background-color:#FFF8F0; border-collapse:collapse;">
+        <tr bgcolor="#D0C8B0">
+            <th><b>Description</b></th>
+            <th><b>HTML Entity</b></th>
+            <th><b>Result</b></th>
+        </tr>
+        <tr>
+            <td>Copyright symbol</td>
+            <td><code>&amp;copy;</code></td>
+            <td>&copy;</td>
+        </tr>
+        <tr>
+            <td>Registered trademark symbol</td>
+            <td><code>&amp;reg;</code></td>
+            <td>&reg;</td>
+        </tr>
+        <tr>
+            <td>Trademark symbol</td>
+            <td><code>&amp;trade;</code></td>
+            <td>&trade;</td>
+        </tr>
+        <tr>
+            <td>Ampersand (and symbol)</td>
+            <td><code>&amp;amp;</code></td>
+            <td>&amp;</td>
+        </tr>
+        <tr>
+            <td>Less than (used in tags)</td>
+            <td><code>&amp;lt;</code></td>
+            <td>&lt;</td>
+        </tr>
+        <tr>
+            <td>Greater than (used in tags)</td>
+            <td><code>&amp;gt;</code></td>
+            <td>&gt;</td>
+        </tr>
+        <tr>
+            <td>Euro currency symbol</td>
+            <td><code>&amp;euro;</code></td>
+            <td>&euro;</td>
+        </tr>
+        <tr>
+            <td>Pound sterling symbol</td>
+            <td><code>&amp;pound;</code></td>
+            <td>&pound;</td>
+        </tr>
+        <tr>
+            <td>Yen/Chinese yuan symbol</td>
+            <td><code>&amp;yen;</code></td>
+            <td>&yen;</td>
+        </tr>
+        <tr>
+            <td>Cent symbol</td>
+            <td><code>&amp;cent;</code></td>
+            <td>&cent;</td>
+        </tr>
+        <tr>
+            <td>Degree symbol</td>
+            <td><code>&amp;deg;</code></td>
+            <td>25&deg;C</td>
+        </tr>
+        <tr>
+            <td>Heart symbol</td>
+            <td><code>&amp;hearts;</code></td>
+            <td>&hearts;</td>
+        </tr>
+        <tr>
+            <td>Diamond symbol</td>
+            <td><code>&amp;diams;</code></td>
+            <td>&diams;</td>
+        </tr>
+        <tr>
+            <td>Left double quotation mark</td>
+            <td><code>&amp;ldquo;</code></td>
+            <td>&ldquo;Hello&rdquo;</td>
+        </tr>
+        <tr>
+            <td>Right double quotation mark</td>
+            <td><code>&amp;rdquo;</code></td>
+            <td>&ldquo;World&rdquo;</td>
+        </tr>
+        <tr>
+            <td>Non-breaking space</td>
+            <td><code>&amp;nbsp;</code></td>
+            <td>Hello&nbsp;&nbsp;World</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <p><b>Examples of special characters in sentences:</b></p>
+    <ul>
+        <li>My website is called <b>Faisol&trade; Technologies</b> &copy; 2025.</li>
+        <li>The price is <b>&euro; 49.99</b> or <b>&pound; 39.99</b> or <b>&yen; 7,800</b>.</li>
+        <li>In HTML, tags are written with <b>&lt;tag&gt; content &lt;/tag&gt;</b>.</li>
+        <li>Water boils at <b>100&deg;C</b> (212&deg;F).</li>
+        <li>I love web development &hearts; &diams; &hearts; for real!</li>
+        <li>He said: &ldquo;HTML is amazing!&rdquo;</li>
+        <li>Use <b>&amp;amp;</b> to display an ampersand: &amp; (example: <b>AT&amp;T</b>).</li>
+    </ul>
+
+    <br>
+
+    <!-- ========== 4. HTML COMMENT (already at the top, but reinforcing here) ========== -->
+    <h2> 4. HTML Comments (&lt;!-- comment --&gt;)</h2>
+    
+    <p>
+        HTML comments are written using <b>&lt;!--</b> and <b>--&gt;</b>. They are <b>not displayed</b> in the browser window,
+        but they are visible when viewing the <u>page source code</u>. Comments are useful for:
+    </p>
+
+    <ul>
+        <li>Explaining your code to other developers</li>
+        <li>Leaving reminders for yourself</li>
+        <li>Temporarily removing code without deleting it</li>
+        <li>Providing documentation within the HTML file</li>
+    </ul>
+
+    <!-- This is another hidden comment inside the body - view page source to see it! -->
+    
+    <pre style="background-color:#E0D8C0; padding:10px; border:1px solid #A09070;">
+    &lt;!-- This is an HTML comment. It will NOT appear on the actual webpage. --&gt;
+    
+    &lt;!-- 
+        Multi-line comments are also possible.
+        You can write multiple lines inside.
+        Great for longer explanations.
+    --&gt;
+    </pre>
+
+    <p>
+        <b>Check the page source (right-click → "View Page Source" or press Ctrl+U) to see:</b>
+    </p>
+    <ul>
+        <li>The comment at the very top of this page</li>
+        <li>This comment right here (inside the content area)</li>
+        <li>The navigation menu comment below</li>
+    </ul>
+
+    <!-- This comment serves as a marker for the navigation section -->
+
+    <br>
+    <hr>
+
+    <!-- ========== BONUS: Combined Example ========== -->
+    <h2> Bonus: All Elements Together</h2>
+
+    <div style="background-color:#E8F0E0; padding:15px; border:2px solid #6B8E4E;">
+        <h3>🌟 Mixed Text Items Demonstration</h3>
+        
+        <blockquote style="background-color:#FFF8E8; padding:12px; margin:10px;">
+            <i>"Not All Heroes Wear Capes."</i>
+            <br><br>
+            <b>— Metro Boomin</b>
+        </blockquote>
+        
+        <hr width="80%">
+        
+        <p align="center">
+            Created by <b>Mohammed Faisol Oreoluwa</b> &copy; 2025 &nbsp;|&nbsp;
+            All rights reserved &reg; &nbsp;|&nbsp;
+            Built with &hearts; using <b>pure HTML</b>
+        </p>
+        
+        <hr>
+        
+        <p><i>Special characters used: &amp; &lt; &gt; &euro; &pound; &yen; &copy; &reg; &trade; &deg; &hearts; &diams;</i></p>
+    </div>
+
+    <br>
+    <hr>
+
+    
+
+    <br>
+
+    <!-- footer with name -->
+    <hr>
+    <p align="center">
+        <b>Mohammed Faisol Oreoluwa</b> &nbsp;|&nbsp; BU-SEN 102 &nbsp;|&nbsp; Text Items Page
+    </p>
+
+    <!-- Final hidden comment to demonstrate multiple comments on page -->
+    <!-- End of textitems.html - all requirements satisfied: blockquote, hr, special characters, and comments -->
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <div id="formatting-navigation" title="Navigation Links" style="background-color:#E8DCB0; padding:12px; border:2px solid #B8925C;">
+        <strong>🔗 NAVIGATION MENU:</strong><br>
+        <a href="index.html">🏠 Home</a> &nbsp;|&nbsp;
+        <a href="about.html">👤 About</a> &nbsp;|&nbsp;
+        <a href="topics.html">📖 Topics</a> &nbsp;|&nbsp;
+        <a href="details.html">🔍 Details</a> &nbsp;|&nbsp;
+        <a href="formatting.html">🎨 Formatting</a> &nbsp;|&nbsp;
+        <a href="lists.html">📋 Lists</a> &nbsp;|&nbsp;
+        <a href="textitems.html">✒️ Text Items</a>
+    </div>
+
+    <meta charset="UTF-8">
+    <title>Formatting | My Learning Website</title>
+</head>
+<body id="formatting-page-body" title="Formatting Page - pre, &amp;nbsp;, div, bgcolor" bgcolor="#FFFAF0">
+
+    <!-- main heading -->
+    <h1> Page Formatting Demonstration</h1>
+
+    <!-- horizontal rule -->
+    <hr>
+
+    <!-- introduction paragraph -->
+    <p>
+        This page demonstrates various <b>HTML formatting techniques</b> including:
+        <u>preformatted text (&lt;pre&gt;)</u>, <u>blank spaces using &amp;nbsp;</u>,
+        a <u>&lt;div&gt; with styling</u>, and a <u>background color for the page</u>.
+    </p>
+
+    <br>
+
+    <!-- ========== 1. PREFORMATTED TEXT (<pre>) ========== -->
+    <h2> 1. Preformatted Text (&lt;pre&gt; tag)</h2>
+    <p>
+        The <b>&lt;pre&gt;</b> tag preserves both spaces and line breaks exactly as written.
+        Below is an ASCII art example:
+    </p>
+
+    <pre id="ascii-art" style="background-color:#E8E0D0; padding:15px; border:1px solid #B0A080; font-family:monospace;">
+    ╔══════════════════════════════════════╗
+    ║                                      ║
+    ║     W E L C O M E   T O   M Y        ║
+    ║     H T M L   F O R M A T T I N G    ║
+    ║              P A G E                 ║
+    ║                                      ║
+    ╚══════════════════════════════════════╝
+    
+          _____   _____   _____   _____
+         /     \ /     \ /     \ /     \
+        |  AI  | | WEB | | DATA| | CLOUD|
+         \_____/ \_____/ \_____/ \_____/
+    </pre>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- ========== 2. BLANK SPACES USING &nbsp; ========== -->
+    <h2> 2. Blank Spaces Using &amp;nbsp;</h2>
+    <p>
+        In HTML, multiple spaces are normally collapsed into one. 
+        To add extra blank spaces, we use the <b>&amp;nbsp;</b> entity (non-breaking space).
+    </p>
+
+    <p>
+        <strong>Example 1:</strong> Hello World (normal spaces)<br>
+        <strong>Example 2:</strong> Hello&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;World (5 spaces using &amp;nbsp;)<br>
+        <strong>Example 3:</strong> My&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;&nbsp;is&nbsp;&nbsp;&nbsp;Mohammed&nbsp;&nbsp;&nbsp;Faisol&nbsp;&nbsp;&nbsp;Oreoluwa
+    </p>
+
+    <p>
+        <b>Demonstration with numbers:</b><br>
+        1&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;5<br>
+        A&nbsp;&nbsp;&nbsp;B&nbsp;&nbsp;&nbsp;C&nbsp;&nbsp;&nbsp;D&nbsp;&nbsp;&nbsp;E
+    </p>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- ========== 3. A <div> WITH STYLING ========== -->
+    <h2> 3. A &lt;div&gt; with Styling</h2>
+    <p>
+        The <b>&lt;div&gt;</b> below has inline styling applied using the <u>style attribute</u>.
+        It includes background color, border, padding, margin, and text alignment.
+    </p>
+
+    <div id="styled-div" title="Styled Div Element" 
+         style="background-color:#B0D4E8; 
+                border:3px solid #2C6E9E; 
+                padding:20px; 
+                margin:15px 0; 
+                text-align:center; 
+                border-radius:15px;
+                font-family:Arial, sans-serif;">
+        
+        <h3 style="color:#1A4D70;">✨ This is a Styled Div ✨</h3>
+        <p>
+            This <b>&lt;div&gt;</b> element has the following styling properties:
+        </p>
+        <ul style="text-align:left; display:inline-block;">
+            <li>Background color: <font color="#1A4D70">#B0D4E8 (light blue)</font></li>
+            <li>Border: 3px solid dark blue</li>
+            <li>Padding: 20px (space inside the div)</li>
+            <li>Margin: 15px 0 (space outside the div)</li>
+            <li>Text alignment: center</li>
+            <li>Border radius: 15px (rounded corners)</li>
+        </ul>
+        <br><br>
+        <p><b> Note:</b> Using the <u>style attribute</u> inside a &lt;div&gt; is a great way to apply inline CSS formatting.</p>
+    </div>
+
+    <br>
+    <hr>
+    <br>
+
+    <h2> 4. Background Color for the Page</h2>
+    <p>
+        The background color of this entire page is set using the <b>bgcolor attribute</b> inside the <b>&lt;body&gt;</b> tag.
+    </p>
+
+    <pre style="background-color:#E0D8C0; padding:10px; border:1px solid #A09070;">
+    &lt;body id="formatting-page-body" bgcolor="#FFFAF0"&gt;
+        ... page content ...
+    &lt;/body&gt;
+    </pre>
+
+    <p>
+        The color <b>#FFFAF0</b> is a soft <i>Floral White</i> background, which makes the page look clean and readable.
+        You can change the bgcolor value to any color name or hex code (e.g., <code>bgcolor="lightgray"</code>, <code>bgcolor="#E0FFFF"</code>, etc.).
+    </p>
+
+    <br>
+    <hr>
+
+    <h2> Bonus: All Techniques Combined</h2>
+
+    <div style="background-color:#F0E6D2; padding:15px; border:2px solid #C0A070;">
+        <h3> Mixed Formatting Example</h3>
+        <pre style="background-color:#E8DCC8; padding:10px;">
+This is inside a &lt;pre&gt; tag.
+Spaces are preserved:     here     are     multiple     spaces.
+        </pre>
+        <p>
+            Using &amp;nbsp; inside a paragraph:&nbsp;&nbsp;&nbsp;&nbsp;See&nbsp;&nbsp;&nbsp;&nbsp;the&nbsp;&nbsp;&nbsp;&nbsp;gaps?<br>
+            Another example: Data&nbsp;&nbsp;Science&nbsp;&nbsp;&amp;&nbsp;&nbsp;AI&nbsp;&nbsp;are&nbsp;&nbsp;my&nbsp;&nbsp;passion.
+        </p>
+        <p><i>This entire block is inside a styled &lt;div&gt; with a warm beige background.</i></p>
+    </div>
+
+    <br>
+    <hr>
+
+    
+
+    <br>
+
+    <hr>
+    <p align="center">
+        <b>Mohammed Faisol Oreoluwa</b> &nbsp;|&nbsp; BU-SEN 102 &nbsp;|&nbsp; Formatting Page
+    </p>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <div id="lists-navigation" title="Navigation Links - All Project Pages" style="background-color:#E0D5B0; padding:12px; border:2px solid #B89B5B;">
+        <strong>🔗 NAVIGATION MENU:</strong><br>
+        <a href="index.html">🏠 Home</a> &nbsp;|&nbsp;
+        <a href="about.html">👤 About</a> &nbsp;|&nbsp;
+        <a href="topics.html">📖 Topics</a> &nbsp;|&nbsp;
+        <a href="details.html">🔍 Details</a> &nbsp;|&nbsp;
+        <a href="formatting.html">🎨 Formatting</a> &nbsp;|&nbsp;
+        <a href="lists.html">📋 Lists</a> &nbsp;|&nbsp;
+        <a href="textitems.html">✒️ Text Items</a>
+    </div>
+
+    <meta charset="UTF-8">
+    <title>Lists Page | My Learning Website</title>
+</head>
+<body id="lists-page-body" title="Lists Page - Ordered, Unordered & Definition Lists" bgcolor="#F5F5DC">
+
+    <!-- main heading -->
+    <h1> Lists Demonstration Page</h1>
+
+    <!-- horizontal rule -->
+    <hr>
+
+    <!-- introduction paragraph -->
+    <p>
+        This page demonstrates the <b>three main types of HTML lists</b>:
+        <u>ordered lists</u>, <u>unordered lists</u>, and <u>definition lists</u>.
+        Each list uses <i>custom styling or numbering</i> as required by the assignment.
+    </p>
+
+    <br>
+
+    <!-- ============================================ -->
+    <!-- 1. ORDERED LIST WITH CUSTOM NUMBERING STYLE -->
+    <!-- ============================================ -->
+    <h2> 1. Ordered List with Custom Numbering Style</h2>
+    
+    <p>
+        The <b>&lt;ol&gt;</b> (ordered list) creates a numbered list. Below are <u>multiple examples</u> 
+        with different custom numbering styles using the <b>type</b> attribute.
+    </p>
+
+    <h3> Example A: Uppercase Roman Numerals (type="I")</h3>
+    <ol type="I">
+        <li><b>Artificial Intelligence</b> – Building intelligent systems</li>
+        <li><i>Machine Learning</i> – Learning from data</li>
+        <li><u>Deep Learning</u> – Neural networks with many layers</li>
+        <li><b>Natural Language Processing</b> – Understanding human language</li>
+        <li><i>Computer Vision</i> – Enabling machines to see</li>
+    </ol>
+
+    <h3> Example B: Lowercase Letters (type="a")</h3>
+    <ol type="a">
+        <li><b>Python Programming</b> – Primary language for AI/ML</li>
+        <li><i>Data Preprocessing</i> – Cleaning and preparing data</li>
+        <li><u>Model Training</u> – Feeding data into algorithms</li>
+        <li><b>Model Evaluation</b> – Testing accuracy and performance</li>
+        <li><i>Model Deployment</i> – Putting models into production</li>
+    </ol>
+
+    <h3> Example C: Custom Start Attribute (start="5")</h3>
+    <ol start="5" type="1">
+        <li><b>Supervised Learning</b> – Learning with labeled data</li>
+        <li><i>Unsupervised Learning</i> – Finding patterns in unlabeled data</li>
+        <li><u>Reinforcement Learning</u> – Learning through rewards and penalties</li>
+        <li><b>Semi-supervised Learning</b> – Mix of labeled and unlabeled data</li>
+    </ol>
+
+    <h3> Example D: Uppercase Letters with Different Start (type="A" start="3")</h3>
+    <ol type="A" start="3">
+        <li><b>Neural Networks</b> – Inspired by the human brain</li>
+        <li><i>Convolutional Neural Networks (CNN)</i> – For image processing</li>
+        <li><u>Recurrent Neural Networks (RNN)</u> – For sequential data like text</li>
+        <li><b>Transformers</b> – Powering modern LLMs like ChatGPT</li>
+    </ol>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- ============================================ -->
+    <!-- 2. UNORDERED LIST WITH CUSTOM STYLE -->
+    <!-- ============================================ -->
+    <h2> 2. Unordered List with Custom Style</h2>
+    
+    <p>
+        The <b>&lt;ul&gt;</b> (unordered list) creates a bulleted list. Below are <u>different bullet styles</u> 
+        using the <b>type</b> attribute: <i>disc, circle, square, and custom markers</i>.
+    </p>
+
+    <h3> Example A: Square Bullets (type="square")</h3>
+    <ul type="square">
+        <li><b>Web Development</b> – HTML, CSS, JavaScript</li>
+        <li><i>Backend Development</i> – PHP, Python, Node.js</li>
+        <li><u>Database Management</u> – MySQL, PostgreSQL, MongoDB</li>
+        <li><b>Version Control</b> – Git and GitHub</li>
+        <li><i>Cloud Computing</i> – AWS, Azure, Google Cloud</li>
+    </ul>
+
+    <h3> Example B: Circle Bullets (type="circle")</h3>
+    <ul type="circle">
+        <li><b>Frontend Frameworks</b> – React, Vue, Angular</li>
+        <li><i>CSS Preprocessors</i> – Sass, LESS</li>
+        <li><u>Build Tools</u> – Webpack, Vite, Parcel</li>
+        <li><b>Package Managers</b> – npm, yarn, pip</li>
+    </ul>
+
+    <h3> Example C: Disc Bullets (type="disc") - Default Style</h3>
+    <ul type="disc">
+        <li><b>Programming Languages I Know</b></li>
+        <li><i>Python</i> – Data science, AI, backend</li>
+        <li><u>JavaScript</u> – Web interactivity, frontend</li>
+        <li><b>PHP</b> – Server-side scripting</li>
+        <li><i>SQL</i> – Database queries</li>
+    </ul>
+
+    <h3> Example D: Nested Unordered List with Mixed Styles</h3>
+    <ul type="square">
+        <li><b>Machine Learning Algorithms</b>
+            <ul type="circle">
+                <li><i>Linear Regression</i> – Predicting continuous values</li>
+                <li><u>Logistic Regression</u> – Binary classification</li>
+                <li><b>Decision Trees</b> – Tree-based decisions</li>
+                <li><i>Random Forest</i> – Ensemble of decision trees</li>
+                <li><u>K-Means Clustering</u> – Grouping similar data points</li>
+            </ul>
+        </li>
+        <li><b>Deep Learning Architectures</b>
+            <ul type="disc">
+                <li><i>CNN (Convolutional Neural Networks)</i> – Image recognition</li>
+                <li><u>RNN (Recurrent Neural Networks)</u> – Sequence prediction</li>
+                <li><b>LSTM (Long Short-Term Memory)</b> – Advanced RNNs</li>
+                <li><i>Transformers</i> – Attention-based models</li>
+            </ul>
+        </li>
+        <li><b>AI Applications</b>
+            <ul type="circle">
+                <li><u>Natural Language Processing</u> – ChatGPT, BERT</li>
+                <li><b>Computer Vision</b> – Facial recognition, object detection</li>
+                <li><i>Autonomous Vehicles</i> – Self-driving cars</li>
+            </ul>
+        </li>
+    </ul>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- ============================================ -->
+    <!-- 3. DEFINITION LIST (dl, dt, dd) -->
+    <!-- ============================================ -->
+    <h2> 3. Definition List (&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;)</h2>
+    
+    <p>
+        The <b>&lt;dl&gt;</b> (definition list) is used to create a list of terms and their descriptions.
+        Each term is wrapped in <b>&lt;dt&gt;</b> (definition term) and each description in <b>&lt;dd&gt;</b> (definition description).
+    </p>
+
+    <h3> Example A: Key Web Development Terms</h3>
+    <dl style="background-color:#FFF8E8; padding:15px; border:1px solid #D4C4A0;">
+        <dt><b>HTML (HyperText Markup Language)</b></dt>
+        <dd>The standard markup language for creating web pages and web applications. <i>It structures the content on the web.</i></dd>
+        
+        <dt><b>CSS (Cascading Style Sheets)</b></dt>
+        <dd>A style sheet language used for describing the presentation of a document written in HTML. <u>It controls colors, fonts, layout, and responsiveness.</u></dd>
+        
+        <dt><b>JavaScript</b></dt>
+        <dd>A programming language that enables interactive web pages. <i>It handles dynamic content, animations, form validation, and AJAX requests.</i></dd>
+        
+        <dt><b>PHP (Hypertext Preprocessor)</b></dt>
+        <dd>A server-side scripting language designed for web development. <b>It is used to create dynamic and interactive websites.</b></dd>
+        
+        <dt><b>SQL (Structured Query Language)</b></dt>
+        <dd>A domain-specific language used to manage and manipulate relational databases. <u>It allows querying, inserting, updating, and deleting data.</u></dd>
+    </dl>
+
+    <h3> Example B: Artificial Intelligence & Machine Learning Terms</h3>
+    <dl style="background-color:#E8F0F8; padding:15px; border:1px solid #9BB8D0;">
+        <dt><b>Artificial Intelligence (AI)</b></dt>
+        <dd>The broad field of computer science focused on creating systems that can perform tasks requiring <i>human intelligence</i>. This includes reasoning, learning, and problem-solving.</dd>
+        
+        <dt><b>Machine Learning (ML)</b></dt>
+        <dd>A subset of AI where algorithms <u>learn from data</u> without being explicitly programmed. Models identify patterns and make predictions based on examples.</dd>
+        
+        <dt><b>Deep Learning (DL)</b></dt>
+        <dd>A specialized branch of ML that uses <b>artificial neural networks with many layers</b> (deep networks) to model complex patterns. It powers technologies like <i>face recognition and ChatGPT</i>.</dd>
+        
+        <dt><b>Natural Language Processing (NLP)</b></dt>
+        <dd>The field of AI focused on enabling computers to <u>understand, interpret, and generate human language</u>. Applications include translation, sentiment analysis, and chatbots.</dd>
+        
+        <dt><b>Computer Vision (CV)</b></dt>
+        <dd>The field of AI that enables computers to <i>interpret and understand visual information</i> from images and videos. Used in facial recognition, medical imaging, and autonomous vehicles.</dd>
+        
+        <dt><b>Neural Network</b></dt>
+        <dd>A computing system inspired by the <b>biological neural networks</b> in animal brains. It consists of interconnected nodes (neurons) organized in layers that process information.</dd>
+    </dl>
+
+    <h3> Example C: Data Science Fundamentals</h3>
+    <dl style="background-color:#F0F0E0; padding:15px; border:1px solid #B0B090;">
+        <dt><b>Data Mining</b></dt>
+        <dd>The process of discovering <i>patterns and knowledge</i> from large amounts of data. It combines statistics, machine learning, and database systems.</dd>
+        
+        <dt><b>Big Data</b></dt>
+        <dd>Extremely large datasets that cannot be processed using <u>traditional data processing techniques</u>. Characterized by the 3 Vs: Volume, Velocity, and Variety.</dd>
+        
+        <dt><b>Data Visualization</b></dt>
+        <dd>The graphical representation of information and data. Using <b>charts, graphs, and maps</b>, visualization tools help make complex data more understandable.</dd>
+        
+        <dt><b>ETL (Extract, Transform, Load)</b></dt>
+        <dd>A data integration process that <i>extracts</i> data from sources, <i>transforms</i> it into a usable format, and <i>loads</i> it into a destination database or data warehouse.</dd>
+    </dl>
+
+    <h3> Example D: Programming Concepts</h3>
+    <dl style="background-color:#F8E0E0; padding:15px; border:1px solid #C09090;">
+        <dt><b>Algorithm</b></dt>
+        <dd>A step-by-step procedure or formula for solving a problem. <u>Algorithms are the foundation of computer programming.</u></dd>
+        
+        <dt><b>Data Structure</b></dt>
+        <dd>A specialized format for <i>organizing, processing, and storing data</i>. Examples include arrays, linked lists, stacks, queues, trees, and graphs.</dd>
+        
+        <dt><b>API (Application Programming Interface)</b></dt>
+        <dd>A set of rules that allows <b>different software applications to communicate with each other</b>. APIs enable integration between systems.</dd>
+        
+        <dt><b>Framework</b></dt>
+        <dd>A reusable set of libraries and tools that provides a <u>foundation for building software applications</u>. Examples include Django, React, Laravel, and Spring Boot.</dd>
+    </dl>
+
+    <br>
+    <hr>
+
+    <!-- ============================================ -->
+    <!-- SUMMARY TABLE OF LIST TYPES -->
+    <!-- ============================================ -->
+    <h2> Quick Reference: HTML List Types</h2>
+    
+    <table border="1" cellpadding="10" cellspacing="0" bgcolor="#FFF8F0" style="border-collapse:collapse;">
+        <tr bgcolor="#D0C8B0">
+            <th><b>List Type</b></th>
+            <th><b>HTML Tags</b></th>
+            <th><b>Purpose</b></th>
+            <th><b>Example</b></th>
+        </tr>
+        <tr>
+            <td><b>Ordered List</b></td>
+            <td><code>&lt;ol&gt;</code> and <code>&lt;li&gt;</code></td>
+            <td>Creates a <u>numbered sequence</u> (1, 2, 3 or A, B, C or I, II, III)</td>
+            <td><ol type="1"><li>First</li><li>Second</li></ol></td>
+        </tr>
+        <tr>
+            <td><b>Unordered List</b></td>
+            <td><code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code></td>
+            <td>Creates a <u>bulleted list</u> with custom markers (disc, circle, square)</td>
+            <td><ul type="square"><li>Item A</li><li>Item B</li></ul></td>
+        </tr>
+        <tr>
+            <td><b>Definition List</b></td>
+            <td><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code></td>
+            <td>Creates a list of <i>terms and their descriptions</i> (like a glossary)</td>
+            <td><dl><dt>Term</dt><dd>Description</dd></dl></td>
+        </tr>
+     </table>
+
+    <br>
+    <hr>
+
+    <!-- ========== NAVIGATION MENU (links to all 7 pages) ========== -->
+    
+    <br>
+
+    <!-- footer with name -->
+    <hr>
+    <p align="center">
+        <b>Mohammed Faisol Oreoluwa</b> &nbsp;|&nbsp; BU-SEN 102 &nbsp;|&nbsp; Lists Page
+    </p>
+
+    <!-- HTML comment to show understanding -->
+    <!-- This lists.html page includes: 
+         - Ordered lists with custom numbering (type="I", type="a", start attribute, type="A")
+         - Unordered lists with custom styles (type="square", type="circle", type="disc", nested lists)
+         - Definition lists (dl, dt, dd) covering Web Dev, AI/ML, Data Science, and Programming terms
+         - Navigation menu linking to all 7 pages
+    -->
+
+</body>
+</html>
